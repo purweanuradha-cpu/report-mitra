@@ -1,0 +1,6 @@
+{
+  "name": "ReportMitra",
+  "description": "Explain medical prescriptions and lab reports in simple language across English and 9 Indian languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
